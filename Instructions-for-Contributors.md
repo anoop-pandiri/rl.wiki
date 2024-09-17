@@ -8,9 +8,17 @@
 
     fix/{Issue prefix}        - for defect/bug 
 
-    cleanup/{Issue prefix}    - for code cleanup 
+    temp/{Issue prefix}       - for work in progress or experimental changes that are not ready
+
+    hotfix/{Issue prefix}     - for defect/bug to master
+
+    chore/{Issue prefix}      - for dependency upgrades or build script or config changes
 
     refractor/{Issue prefix}  - for code refractoring
+
+    cleanup/{Issue prefix}    - for removing unnecessary code
+
+    doc/{Issue prefix}        - for updating documentation
 
     (eg. feature/RL-0002)
 
