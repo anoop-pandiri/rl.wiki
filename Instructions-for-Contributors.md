@@ -1,7 +1,3 @@
-# Welcome to the rl wiki!
-
-## Project rules:
-
 ### kindly follow appropriate naming while creating branches:
 
     feature/{Issue prefix}    - for new feature/enhancement 
